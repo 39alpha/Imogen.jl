@@ -29,6 +29,7 @@ export AbstractVertex, AbstractUnnamedVertex, AbstractNamedVertex, id, name, pay
 export UnnamedVertex, Vertex, clone
 export Hasse, top, bottom, vertices, zero!, prune, graphviz
 export WilliamsBeer, ExactWilliamsBeer, pid, pid!
+export MinMutualInfo, ExactMinMutualInfo
 export Significance, EmpiricalSig, AnalyticSig, sig, @sig
 export histories, box, encodehistories
 
@@ -52,6 +53,7 @@ include("te.jl")
 include("lattice.jl")
 include("pid.jl")
 include("williamsbeer.jl")
+include("mmi.jl")
 
 include("sig.jl")
 
